@@ -1,0 +1,97 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-50: #eff6ff;
+  --color-brand-100: #dbeafe;
+  --color-brand-200: #bfdbfe;
+  --color-brand-300: #93c5fd;
+  --color-brand-400: #60a5fa;
+  --color-brand-500: #3b82f6;
+  --color-brand-600: #2563eb;
+  --color-brand-700: #1d4ed8;
+  --color-brand-800: #1e40af;
+  --color-brand-900: #1e3a8a;
+  --color-brand-950: #172554;
+
+  --font-sans: "Inter", system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    @apply antialiased text-gray-900 bg-gray-50;
+  }
+}
+
+@layer components {
+  .primary-button {
+    @apply px-6 py-3 bg-blue-600 text-white font-bold rounded-xl shadow-lg hover:bg-blue-700 hover:shadow-xl hover:-translate-y-0.5 transition-all disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .secondary-button {
+    @apply px-6 py-3 bg-white text-gray-700 font-bold rounded-xl border border-gray-200 hover:bg-gray-50 hover:border-gray-300 transition-all;
+  }
+}
+
+/* Custom Glassmorphism Utilities */
+@layer utilities {
+  .glass {
+    @apply bg-white/70 backdrop-blur-lg border border-white/20 shadow-xl;
+  }
+
+  .glass-card {
+    @apply bg-white/80 backdrop-blur-md border border-gray-100 shadow-sm rounded-2xl transition-all duration-300;
+  }
+
+  /* Fallback for brand colors if theme doesn't pick up immediately */
+  .text-brand-600 {
+    @apply text-blue-600;
+  }
+
+  .bg-brand-600 {
+    @apply bg-blue-600;
+  }
+
+  .bg-brand-50 {
+    @apply bg-blue-50;
+  }
+
+  .border-brand-100 {
+    @apply border-blue-100;
+  }
+
+  .border-brand-200 {
+    @apply border-blue-200;
+  }
+
+  .text-brand-700 {
+    @apply text-blue-700;
+  }
+
+  .bg-brand-700 {
+    @apply bg-blue-700;
+  }
+
+  .bg-brand-500 {
+    @apply bg-blue-500;
+  }
+
+  .focus\:ring-brand-500:focus {
+    @apply ring-blue-500;
+  }
+
+  .focus\:border-brand-500:focus {
+    @apply border-blue-500;
+  }
+
+  .border-brand-500 {
+    @apply border-blue-500;
+  }
+
+  .text-brand-900 {
+    @apply text-blue-900;
+  }
+
+  .border-t-brand-600 {
+    @apply border-t-blue-600;
+  }
+}
